@@ -1,0 +1,7 @@
+# robots.txt — Senja Cafe by Tya's Kitchen
+# Ganti domain di bawah dengan domain produksi sebelum situs diluncurkan.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://senjacafe.id/sitemap.xml
